@@ -1,0 +1,7 @@
+p 37 h 6 normalized distinct solutions by branch [128, 120, 240, 384]
+p 101 h 6 normalized distinct solutions by branch [192, 120, 240, 384]
+p 151 h 6 normalized distinct solutions by branch [128, 120, 240, 480]
+p 229 h 6 normalized distinct solutions by branch [224, 120, 240, 384]
+r 8 p 10009 degree 6 cycle length 2 cases 1680
+r 8 p 10009 degree 6 cycle length 3 cases 40320
+r 8 p 10009 degree 6 cycle length 4 cases 1517040
